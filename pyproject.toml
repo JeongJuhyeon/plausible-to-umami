@@ -1,0 +1,13 @@
+[project]
+name = "plausible-umami-importer"
+version = "0.1.0"
+description = "Generate Umami SQL inserts from Plausible CSV export"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "JeongJuhyeon" }
+]
+
+[tool.uv]
+# No runtime dependencies required.
